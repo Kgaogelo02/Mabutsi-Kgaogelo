@@ -2,7 +2,7 @@
 new Typed('.typed-target', {
     strings: [
         'Graduate Software Developer',
-        'Java and Python Developer',
+        'C# and ASP.NET Core Developer',
         'Data-Driven Programmer',
     ],
     typeSpeed:      60,
