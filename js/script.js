@@ -1,8 +1,7 @@
 'use strict';
 new Typed('.typed-target', {
     strings: [
-        'BSc Computer Science and Economics Graduate',
-        'Software Developer',
+        'Graduate Software Developer',
         'Java and Python Developer',
         'Data-Driven Programmer',
     ],
